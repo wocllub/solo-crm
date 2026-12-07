@@ -73,11 +73,11 @@ export function renderReport(
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>영업 폴더 동기화 시험 실행</title>
 <style>
-:root{--bg:#f4f5f2;--surface:#fff;--ink:#17202a;--muted:#68727d;--line:#e4e7e2;--accent:#0f7a5c;--won:#0f7a5c;--won-bg:#e2f0e9;--nego:#3d5fc4;--nego-bg:#e8edfa;--quote:#7d8794;--quote-bg:#eef0f2;--po:#c0801a;--po-bg:#fbf0dc;--lost:#c8484f}
+:root{--bg:#f5f7fa;--surface:#fff;--ink:#0f172a;--muted:#55657c;--line:#e2e8f0;--accent:#0f7a5c;--won:#0f7a5c;--won-bg:#e4f4ec;--nego:#3355c4;--nego-bg:#e8edfb;--quote:#5e6b7c;--quote-bg:#eef2f6;--po:#b06a10;--po-bg:#fdf1de;--lost:#b23a44}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 "Malgun Gothic",-apple-system,sans-serif}
 .wrap{max-width:1280px;margin:0 auto;padding:24px 16px 64px;display:grid;gap:20px}
-header{padding:20px 24px;border-radius:14px;background:linear-gradient(135deg,#11201b,#1f4c3d);color:#f2f6f4}
-header h1{margin:4px 0;font-size:22px} header .sub{color:#8fd9bb;font-weight:600;font-size:13px} header p{margin:6px 0 0;font-size:12.5px;color:rgba(242,246,244,.75)}
+header{padding:20px 24px;border-radius:14px;background:linear-gradient(135deg,#ffffff,#f1f8f4 58%,#e7f4ed);border:1px solid var(--line);color:var(--ink)}
+header h1{margin:4px 0;font-size:22px} header .sub{color:var(--accent);font-weight:700;font-size:13px} header p{margin:6px 0 0;font-size:12.5px;color:var(--muted)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 .kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .kpi .lb{font-size:12px;color:var(--muted)} .kpi .v{font-size:22px;font-weight:700} .kpi .d{font-size:12px;color:var(--muted)}
@@ -85,7 +85,7 @@ section{background:var(--surface);border:1px solid var(--line);border-radius:12p
 h2{font-size:16px;margin:0 0 4px} .hint{font-size:12.5px;color:var(--muted);margin:0 0 12px}
 .tbl{overflow-x:auto} table{border-collapse:collapse;width:100%;font-size:12.5px;min-width:900px}
 th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{background:#f7f8f5;color:var(--muted);font-weight:600;white-space:nowrap} .r{text-align:right;white-space:nowrap} .num{white-space:nowrap;font-family:Consolas,monospace}
+th{background:#f8fafc;color:var(--muted);font-weight:600;white-space:nowrap} .r{text-align:right;white-space:nowrap} .num{white-space:nowrap;font-family:Consolas,monospace}
 .note{font-size:11.5px;color:var(--muted)} .bad{color:var(--lost);font-weight:600}
 .pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap}
 .pill.won{background:var(--won-bg);color:var(--won)}.pill.nego{background:var(--nego-bg);color:var(--nego)}.pill.quote{background:var(--quote-bg);color:var(--quote)}.pill.po{background:var(--po-bg);color:var(--po)}

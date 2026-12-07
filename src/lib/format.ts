@@ -28,9 +28,9 @@ export const stamp = (iso: string) => {
 
 // 월별 색 (1~12월): [옅은 배경, 진한 띠]
 export const MCOL: [string, string][] = [
-  ["#f2f4fb", "#6375c9"], ["#f5f2fa", "#8a6cc0"], ["#fbf1f5", "#c25b85"], ["#eef7f3", "#3f9a78"],
-  ["#fbf5ea", "#c8962e"], ["#eef6f8", "#3b8fa6"], ["#f8f6e8", "#a8952c"], ["#fbf0f0", "#c75c5c"],
-  ["#eef4fa", "#4a85c0"], ["#eef6f0", "#4f9a5d"], ["#f3f1fa", "#7461b8"], ["#fbf2ec", "#c87642"],
+  ["#f4f6fc", "#4a5fb5"], ["#f7f5fc", "#7757b3"], ["#fcf4f7", "#ad4770"], ["#f1f8f4", "#2a7d5c"],
+  ["#fcf6ea", "#94661a"], ["#f1f7fa", "#2e7b92"], ["#faf8ec", "#7c6b14"], ["#fdf3f3", "#ad4545"],
+  ["#f2f6fb", "#3a6ea6"], ["#f2f8f3", "#3c8150"], ["#f6f4fc", "#6653a6"], ["#fcf4ee", "#a66034"],
 ];
 
 export const mOf = (d: string | null | undefined) => {

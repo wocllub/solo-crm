@@ -58,7 +58,7 @@ let quitting = false;
 function createWindow(show: boolean) {
   win = new BrowserWindow({
     width: 1280, height: 860, minWidth: 380, minHeight: 500, show: false, title: APP_NAME,
-    icon: path.join(appRoot, "build", "icon.png"), backgroundColor: "#f4f5f2", autoHideMenuBar: true,
+    icon: path.join(appRoot, "build", "icon.png"), backgroundColor: "#f5f7fa", autoHideMenuBar: true,
     webPreferences: { preload: path.join(import.meta.dirname, "preload.cjs"), contextIsolation: true, sandbox: true, backgroundThrottling: false },
   });
   win.loadURL(devUrl || "app://solo/index.html");
